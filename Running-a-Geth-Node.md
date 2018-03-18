@@ -1,15 +1,19 @@
-Setting Up and Syncing a Geth Node
-### _Window 1: Geth Node_ 
 
-##   Download Geth and add to PATH
+*_Shell Window 1: Geth Node_ *
+
+##   1. Download Geth and add to PATH
 
 Download the [latest Geth binary](https://geth.ethereum.org/downloads/) from their main website.
 
-Put the geth binary in a folder of your choice, then add it to your path. 
+Geth is a reference _Ethereum Client_ which allows you to interact with the Ethereum network.
 
-To add files/folders to path: https://youtu.be/5G2oGadQN0w
 
-##   Run a light geth client on Ropsten testnet 
+
+Place the geth binary in a folder of your choice, then add it to your path. 
+
+ - To add files/folders to path: https://youtu.be/5G2oGadQN0w
+
+##   2. Run a light geth client on Ropsten testnet 
 
 Now that geth is installed, you can start your node and begin syncing.
 
@@ -25,7 +29,7 @@ Now that geth is installed, you can start your node and begin syncing.
 
 *Keep your geth instance running while you are planning to deploy contracts and send transactions!*
 
-### _NOTE:_
-Even though you are performing a light syncin, be warned that this _can eat up your hard drive space quickly._
+### _NOTE:_ Disk Space
+Even though you are performing a light sync, be warned that this _can eat up your hard drive space quickly._
 
 If geth does eat up your hard disk space, use `geth removedb` and `geth removedb --testnet` to delete all local chain data.
