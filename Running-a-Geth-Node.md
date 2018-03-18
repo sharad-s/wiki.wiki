@@ -1,5 +1,5 @@
 
-**_Terminal 1: Geth Node_ **
+**_Terminal 1: Geth Node_**
 
 ##   1. Download Geth and add to PATH
 
