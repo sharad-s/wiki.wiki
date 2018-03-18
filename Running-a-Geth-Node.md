@@ -1,7 +1,7 @@
 Setting Up and Syncing a Geth Node
 _Window 1: Geth Node_ 
 
-##  Download Geth and add to PATH
+##   - Download Geth and add to PATH
 
 Download the [latest Geth binary](https://geth.ethereum.org/downloads/) from their main website.
 
@@ -9,7 +9,7 @@ Put the geth binary in a folder of your choice, then add it to your path.
 
 To add files/folders to path: https://youtu.be/5G2oGadQN0w
 
-## Run the light geth client on testnet 
+## -  Run the light geth client on testnet 
 
 Now that geth is installed, you can start your node and begin syncing.
 
